@@ -1,6 +1,6 @@
 'use strict';
 // Confirmed public contact details can be supplied here without changing the layout.
-const CONTACT = Object.freeze({ email: '', phone: '' });
+const CONTACT = Object.freeze({ email: 'hello@curentlabs.com', phone: '' });
 const menuButton = document.querySelector('.menu-toggle');
 const mobileNav = document.querySelector('#mobile-nav');
 function closeMenu() {
@@ -10,7 +10,6 @@ function closeMenu() {
 }
 menuButton.addEventListener('click', () => {
   const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isOpen));
   menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
   mobileNav.hidden = isOpen;
 });
