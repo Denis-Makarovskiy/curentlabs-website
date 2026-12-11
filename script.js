@@ -1,6 +1,6 @@
 'use strict';
 // Confirmed public contact details can be supplied here without changing the layout.
-const CONTACT = Object.freeze({ email: 'hello@curentlabs.com', phone: '' });
+const CONTACT = Object.freeze({ email: 'hello@curentlabs.com', phone: '+1 (478) 309-7957' });
 const menuButton = document.querySelector('.menu-toggle');
 const mobileNav = document.querySelector('#mobile-nav');
 function closeMenu() {
